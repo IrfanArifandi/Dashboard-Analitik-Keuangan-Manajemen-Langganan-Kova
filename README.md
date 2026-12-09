@@ -12,7 +12,8 @@ Aplikasi web interaktif berbasis dasbor untuk mencatat arus kas harian (pemasuka
 
 Akses aplikasi langsung di: **[https://dashboard-analitik-keuangan-kova.vercel.app/](https://dashboard-analitik-keuangan-kova.vercel.app/)**
 
-![Preview Dashboard Kova](./docs/preview.png)
+![Preview Dashboard Kova](<img width="1366" height="639" alt="image" src="https://github.com/user-attachments/assets/198ded5d-7df6-4c1c-889d-57160db9bbc6" />
+)
 
 ## Fitur Utama
 
