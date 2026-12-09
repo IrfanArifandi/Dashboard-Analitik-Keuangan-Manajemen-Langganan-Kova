@@ -2,7 +2,7 @@
 
 <!-- Ganti dengan logo Kova: ![Kova Logo](./public/logo.png) -->
 
-# 💎 Kova
+#  Kova
 
 ### Analitik Keuangan & Manajemen Langganan
 
